@@ -1,0 +1,10 @@
+<b>Car Folder Player</b> is a lightweight, open-source audio player built specifically for Android car head units, tablets, and landscape displays. Instead of relying on cluttered media libraries or ID3 tag databases, it lets you browse and play music directly from your folders and USB drives.
+
+<b>Key Features:</b>
+<ul>
+<li><b>Direct Folder Navigation:</b> Browse local storage, SD cards, and USB flash drives by directory structure with instant switching between folders.</li>
+<li><b>Driver-Friendly Landscape UI:</b> Large touch targets, high-contrast dark theme, clear track lists, and album art preview tailored for safe in-car use.</li>
+<li><b>USB &amp; Boot Automation:</b> Automatically detect connected USB drives and resume playback when the head unit boots up.</li>
+<li><b>Essential Playback Controls:</b> Full support for shuffle, repeat all, repeat single track, seek bar scrubbing, and hardware steering wheel media buttons.</li>
+<li><b>Lightweight &amp; Private:</b> Fast startup, minimal resource footprint, zero ads, no trackers, and no internet permissions required.</li>
+</ul>
